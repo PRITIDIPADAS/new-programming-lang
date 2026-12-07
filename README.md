@@ -98,3 +98,6 @@ PASO is an educational language and currently focuses on its documented core. La
 - A GitHub Actions workflow is included in the source archive.
 
 See [the complete source archive](./PASO-source.tar.gz) for the full project.
+
+
+The complete implementation and documentation are included in the published PASO source archive.

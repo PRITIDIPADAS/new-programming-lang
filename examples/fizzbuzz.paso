@@ -1,0 +1,36 @@
+// FizzBuzz Program
+// Demonstrates conditionals and logical operators in PASO
+
+save 20 to limit
+save 1 to i
+
+while i below limit do
+  // Check divisibility using integer arithmetic
+  // For x to be divisible by y: (x div y) * y should equal x
+  save i div 3 to div3
+  save div3 times 3 to mult3
+  
+  save i div 5 to div5
+  save div5 times 5 to mult5
+  
+  // Check if divisible by both 3 and 5
+  save mult3 equals i to divisible_by_3
+  save mult5 equals i to divisible_by_5
+  save divisible_by_3 and divisible_by_5 to fizzbuzz
+  
+  when fizzbuzz then
+    show "FizzBuzz"
+  else
+    when divisible_by_3 then
+      show "Fizz"
+    else
+      when divisible_by_5 then
+        show "Buzz"
+      else
+        show i
+      done
+    done
+  done
+  
+  save i plus 1 to i
+done

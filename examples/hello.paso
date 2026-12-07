@@ -1,0 +1,4 @@
+// Hello World - The simplest PASO program
+
+show "Hello, PASO!"
+show "Welcome to the perfect programming language!"

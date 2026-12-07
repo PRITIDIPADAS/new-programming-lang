@@ -1,0 +1,32 @@
+// Loop Examples
+// Demonstrates different types of loops in PASO
+
+show "=== Repeat Loop ==="
+save 5 to count
+save 1 to i
+repeat count
+  show "Iteration " plus i
+  save i plus 1 to i
+again
+
+show ""
+show "=== While Loop ==="
+save 0 to i
+while i below 5 do
+  show "While iteration " plus i
+  save i plus 1 to i
+done
+
+show ""
+show "=== Nested Loops ==="
+save 3 to rows
+save 3 to cols
+save 1 to r
+repeat rows
+  save 1 to c
+  repeat cols
+    show "Row " plus r plus ", Col " plus c
+    save c plus 1 to c
+  again
+  save r plus 1 to r
+again

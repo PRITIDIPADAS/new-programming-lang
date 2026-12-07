@@ -1,0 +1,10 @@
+// Logical operators return Booleans and short-circuit.
+func announce()
+  show "This line should not run"
+  return true
+end
+
+show false and announce()
+show true or announce()
+show not false
+show 5 above 2 and 2 below 5

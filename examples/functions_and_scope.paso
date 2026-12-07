@@ -1,0 +1,23 @@
+// Functions can read globals, create locals, and call other functions.
+save 12 to base
+
+func add(left, right)
+  return left plus right
+end
+
+func add_base(value)
+  save add(value, base) to result
+  return result
+end
+
+func factorial(n)
+  when n below 2 then
+    return 1
+  done
+  return n times factorial(n minus 1)
+end
+
+show add(20, 22)
+show add_base(8)
+show factorial(5)
+show base

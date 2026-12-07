@@ -1,0 +1,5 @@
+// Strings can use either quote style and common escape sequences.
+save "PASO" to language
+show "Hello, " plus language plus "!"
+show "first line\nsecond line"
+show 'single quoted text'

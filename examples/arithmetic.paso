@@ -1,0 +1,49 @@
+// Arithmetic Operations
+// Demonstrates basic math in PASO
+
+save 10 to x
+save 5 to y
+save 3 to z
+
+show "=== Arithmetic Operations ==="
+
+// Addition
+save x plus y to sum
+show "Addition:"
+show x
+show "+"
+show y
+show "="
+show sum
+
+// Subtraction
+save x minus y to diff
+show "Subtraction:"
+show x
+show "-"
+show y
+show "="
+show diff
+
+// Multiplication
+save x times y to product
+show "Multiplication:"
+show x
+show "*"
+show y
+show "="
+show product
+
+// Division
+save x over y to quotient
+show "Division:"
+show x
+show "/"
+show y
+show "="
+show quotient
+
+// Complex expression
+save x times y minus z over 2 to complex
+show "Complex expression (x * y - z / 2):"
+show complex

@@ -1,0 +1,28 @@
+// Greatest Common Divisor
+// Demonstrates the Euclidean algorithm in PASO
+
+func gcd(a, b)
+  when b equals 0 then
+    return a
+  done
+  save a div b to quotient
+  save a minus quotient times b to remainder
+  return gcd(b, remainder)
+end
+
+save 48 to x
+save 18 to y
+
+show "GCD of"
+show x
+show "and"
+show y
+show "is:"
+show gcd(x, y)
+
+// Test more cases
+show ""
+show "More examples:"
+show "gcd(12, 8) = " plus gcd(12, 8)
+show "gcd(100, 25) = " plus gcd(100, 25)
+show "gcd(17, 13) = " plus gcd(17, 13)

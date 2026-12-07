@@ -1,0 +1,21 @@
+// Fibonacci Sequence
+// Demonstrates recursion and loops in PASO
+
+func fibonacci(n)
+  when n below 2 then
+    return n
+  done
+  save fibonacci(n minus 1) to a
+  save fibonacci(n minus 2) to b
+  return a plus b
+end
+
+save 10 to n
+show "Fibonacci sequence (first " plus n plus " numbers):"
+
+save 0 to i
+while i below n do
+  save fibonacci(i) to fib
+  show fib
+  save i plus 1 to i
+done

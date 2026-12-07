@@ -1,0 +1,5 @@
+// PASO's small built-in function set.
+show abs(-14)
+show len("programming")
+show max(7, 12)
+show min(7, 12)

@@ -1,0 +1,15 @@
+// Nested conditions and the three comparison operators.
+save -4 to temperature
+when temperature above 0 then
+  show "above zero"
+else
+  when temperature below 0 then
+    show "below zero"
+  else
+    show "exactly zero"
+  done
+done
+
+when true and not false then
+  show "logic works"
+done

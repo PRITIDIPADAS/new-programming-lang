@@ -1,0 +1,24 @@
+// Factorial Function
+// Demonstrates recursion and functions in PASO
+
+func factorial(n)
+  when n below 2 then
+    return 1
+  done
+  save n times factorial(n minus 1) to result
+  return result
+end
+
+save 6 to n
+show "Factorial of"
+show n
+show "is:"
+show factorial(n)
+
+// Test a few more values
+save 0 to i
+while i below 6 do
+  save factorial(i) to f
+  show "factorial(" plus i plus ") = " plus f
+  save i plus 1 to i
+done

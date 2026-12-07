@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paso-lang"
+version = "1.0.0"
+description = "An educational English-like programming language with an interpreter, compiler, and stack VM"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "PASO contributors" }]
+dependencies = []
+
+[project.scripts]
+paso = "paso:main"
+paso-demos = "demos:main"
+
+[tool.setuptools]
+py-modules = ["paso", "lexer", "parser", "ast_nodes", "interpreter", "compiler", "vm", "demos"]

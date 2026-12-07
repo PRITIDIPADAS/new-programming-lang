@@ -1,0 +1,12 @@
+// Input Example
+// Demonstrates user input in PASO
+
+ask "What is your name? " to name
+show "Hello, " plus name plus "!"
+
+ask "Enter your age: " to age
+show "You are " plus age plus " years old."
+
+ask "Enter a number: " to num
+save num times 2 to doubled
+show "Double that is: " plus doubled

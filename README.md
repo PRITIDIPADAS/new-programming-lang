@@ -4,6 +4,13 @@
 
 It is deliberately small enough to understand from end to end. You can inspect every stage between a source file and its execution: tokens, an abstract syntax tree (AST), bytecode instructions, function call frames, and the VM operand stack.
 
+
+## Devpost project overview
+
+**Elevator pitch:** PASO makes language internals visible: write English-like programs, then inspect their tokens, AST, bytecode, and stack execution in an interpreter and virtual machine.
+
+The copy-ready project name, full overview, feature list, architecture, quick-start commands, documentation index, and implementation boundaries are collected in [DEVPOST_PROJECT_OVERVIEW.md](DEVPOST_PROJECT_OVERVIEW.md).
+
 ## At a glance
 
 ```paso

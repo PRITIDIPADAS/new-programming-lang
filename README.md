@@ -2,7 +2,7 @@
 
 **PASO (Programming Assembly Stack-Oriented)** is a small educational programming language built to be understood end to end. It includes a lexer, recursive-descent parser, abstract syntax tree, tree-walking interpreter, bytecode compiler, and stack-based virtual machine.
 
-> The full source tree, tests, examples, documentation, and project metadata are currently packaged in the downloadable archive: [PASO-programming-language.zip](./PASO-programming-language.zip).
+> The full source tree, tests, examples, documentation, and project metadata are currently packaged in the downloadable archive: [PASO-source.tar.gz](./PASO-source.tar.gz).
 
 ## Features
 
@@ -97,4 +97,4 @@ PASO is an educational language and currently focuses on its documented core. La
 - Python bytecode compilation checks pass.
 - A GitHub Actions workflow is included in the source archive.
 
-See [the complete source archive](./PASO-programming-language.zip) for the full project.
+See [the complete source archive](./PASO-source.tar.gz) for the full project.

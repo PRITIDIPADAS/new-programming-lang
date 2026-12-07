@@ -1,0 +1,42 @@
+name: Expand PASO source archive
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  expand-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Expand source tree and commit it
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [[ ! -f PASO-source.tar.gz ]]; then
+            echo "No source archive remains; nothing to expand."
+            exit 0
+          fi
+
+          source_dir="$(mktemp -d)"
+          tar --no-same-owner --no-same-permissions -xzf PASO-source.tar.gz -C "$source_dir"
+          cp -a "$source_dir/." .
+          rm -rf "$source_dir"
+
+          rm -f PASO-source.tar.gz
+          rm -f .github/workflows/expand-source.yml
+
+          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Expand PASO source tree into repository"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
